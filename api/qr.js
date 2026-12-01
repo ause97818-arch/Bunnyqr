@@ -15,7 +15,7 @@
  * se set hota hai (default neeche diya hai).
  */
 
-const DEFAULT_BACKEND = 'http://38.29.171.138:160';
+const DEFAULT_BACKEND = 'http://201.7.16.67:25658';
 const TIMEOUT_MS = 25000; // panel ko naya QR banane me ~10s tak lag sakta hai
 const RETRIES = 1; // network hiccup par 1 baar dobara try
 
